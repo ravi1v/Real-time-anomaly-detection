@@ -160,3 +160,4 @@ The detector sends `GET http://<esp_ip>/alert?type=<code>` with
 `1 = fire / explosion / collapse`, `2 = road accident / medical emergency` (ambulance),
 `3 = fight / weapon / stampede / flood / other` (police).
 # Real-time-anomaly-detection
+# Real-time-anomaly-detection
