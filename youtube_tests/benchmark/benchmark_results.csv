@@ -1,0 +1,46 @@
+video_id,category,split,alerts,first_alert_s,detected,correct,n_alerts,n_right
+KMJS66jBtVQ,Normal,tune,,,False,True,0,0
+-1bRhYjw1qE,Normal,heldout,,,False,True,0,0
+Gr0HpDM8Ki8,Normal,tune,,,False,True,0,0
+DsNlBrFJ6fI,Normal,heldout,,,False,True,0,0
+15wFQbQOWYI,Normal,tune,,,False,True,0,0
+Om_TBX9DlyM,Normal,heldout,,,False,True,0,0
+-8zyEwAa50Q,Normal,tune,,,False,True,0,0
+cJatWBDNabE,Normal,heldout,,,False,True,0,0
+zBBVnq20HFU,Normal,tune,,,False,True,0,0
+bVjKxbKBRVE,Normal,heldout,,,False,True,0,0
+U7HRKjlXK-Y,Normal,tune,"RoadAccidents@213s, Anomaly@214s",212.7,True,False,2,0
+hGD2FaiHmPE,Normal,heldout,,,False,True,0,0
+Vhc1KUuCRmM,Fire,tune,Fire@5s,4.7,True,True,1,1
+96ppYJ9OcNA,Fire,heldout,"Fire@2s, Fire@32s, Fire@62s, Anomaly@90s",1.8,True,True,4,3
+F3nNn_GoD8k,Fire,tune,"Fire@2s, Explosion@32s",1.7,True,True,2,2
+lmAX-ity2eI,Explosion,tune,"Anomaly@13s, MedicalEmergency@13s, Anomaly@43s, Fire@45s, MedicalEmergency@51s, Fight@55s",12.6,True,True,6,1
+8wfQto1j6xI,Explosion,heldout,Fire@9s,9.4,True,True,1,1
+N34_luwdTII,Explosion,tune,"Fire@6s, Collapse@19s, Collapse@49s, Fire@59s",5.7,True,True,4,2
+1fXmdxUzS54,RoadAccident,tune,RoadAccidents@5s,5.4,True,True,1,1
+eX-oenEKhM4,RoadAccident,heldout,"RoadAccidents@4s, RoadAccidents@34s, RoadAccidents@72s",3.6,True,True,3,3
+9w63U51u76k,RoadAccident,tune,"RoadAccidents@6s, RoadAccidents@40s, RoadAccidents@70s, RoadAccidents@101s, RoadAccidents@132s, RoadAccidents@162s",5.9,True,True,6,6
+pghj5IUpbgM,Fight,tune,Fight@13s,12.6,True,True,1,1
+0m_ytEJBBAk,Fight,heldout,"Anomaly@13s, Collapse@19s, RoadAccidents@27s, Anomaly@43s, Fire@45s",12.6,True,True,5,2
+5XxaSa14beI,MedicalEmergency,tune,"MedicalEmergency@12s, RoadAccidents@16s",11.7,True,True,2,1
+SQZcn2pD28I,Robbery/Weapon,tune,"Stampede@5s, Stampede@35s",5.0,True,False,2,0
+V-7ypvfxYrY,Robbery/Weapon,heldout,"Weapon@2s, Anomaly@12s, Weapon@32s, Anomaly@42s, Weapon@62s",1.7,True,True,5,5
+KMC5lqRmKvo,Robbery/Weapon,tune,"MedicalEmergency@2s, Anomaly@14s, Weapon@16s, Anomaly@46s, MedicalEmergency@54s, MedicalEmergency@86s",1.8,True,True,6,3
+DN3IO848sgU,Robbery/Weapon,heldout,"Anomaly@12s, Weapon@13s, Vandalism@17s, Anomaly@42s, Weapon@44s, Fight@50s",11.7,True,True,8,5
+cvcdR_ykW5I,Stampede,tune,"Stampede@2s, Stampede@32s",1.7,True,True,2,2
+VBxQS8Znsqs,Stampede,heldout,Stampede@2s,1.7,True,True,1,1
+lMU-gofubNM,Flood,tune,"Flood@2s, Collapse@9s, Flood@43s, Collapse@45s",1.8,True,True,4,2
+zV0wMxb7ht8,Vandalism,tune,"Vandalism@6s, Anomaly@12s",5.7,True,True,2,2
+wqPUDp_lQ9Y,Vandalism,heldout,"Anomaly@12s, RoadAccidents@15s, MedicalEmergency@22s, Anomaly@42s, RoadAccidents@45s, Fire@49s",11.7,True,True,6,2
+azLV9Ob7VKY,Vandalism,tune,"Vandalism@44s, Anomaly@48s, Fight@71s, Anomaly@78s, RoadAccidents@80s, Vandalism@86s",44.0,True,True,8,4
+1T5yiSmNwVM,MedicalEmergency,heldout,,,False,False,0,0
+7ckfH6Sj9xk,MedicalEmergency,tune,"Fire@15s, Anomaly@17s, Anomaly@47s, Fire@47s, Anomaly@88s",15.3,True,False,5,0
+ul2gjKJL9RM,MedicalEmergency,heldout,,,False,False,0,0
+DaX1nxC2SWw,MedicalEmergency,tune,"MedicalEmergency@53s, Weapon@63s, Vandalism@71s, MedicalEmergency@101s",53.0,True,True,4,2
+S33Nh6r8-HU,Fight,tune,"Fire@1s, Fire@61s, Anomaly@82s",1.0,True,True,3,1
+_vEgatEhun4,BuildingCollapse,tune,"Collapse@3s, Anomaly@13s, RoadAccidents@15s, Fire@17s, Stampede@37s, Collapse@43s",2.5,True,True,6,2
+Y4udi5SaRD8,Fire,heldout,Fire@14s,13.7,True,True,1,1
+Oc9ylarxGMw,Robbery/Weapon,tune,"Weapon@5s, Anomaly@12s",5.0,True,True,2,2
+Wwu20e9pfxg,Fight,heldout,,,False,False,0,0
+2p_vMFXm7gs,RoadAccident,heldout,"RoadAccidents@2s, RoadAccidents@32s, RoadAccidents@62s, RoadAccidents@92s, Anomaly@93s",1.7,True,True,5,4
+6LENra-YGXE,RoadAccident,tune,"RoadAccidents@2s, RoadAccidents@32s",1.8,True,True,2,2

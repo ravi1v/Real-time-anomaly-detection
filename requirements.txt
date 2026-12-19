@@ -1,0 +1,19 @@
+# Python 3.10 (tested), CPU only
+torch==1.13.1
+torchvision==0.14.1
+opencv-python>=4.8
+numpy<2
+pandas>=2.0
+scikit-learn>=1.1
+matplotlib>=3.5
+Pillow
+requests
+streamlit>=1.50
+altair>=5
+mss          # screen capture source
+plyer        # desktop popup alerts
+open_clip_torch==2.24.0   # CLIP scene recogniser (downloads ViT-B-32 LAION-2B weights on first run, ~600 MB)
+yt-dlp       # only for downloading the YouTube benchmark videos
+fastapi      # server.py - detection + alert API that also serves the website
+uvicorn
+python-multipart   # video uploads from the console

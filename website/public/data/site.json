@@ -1,0 +1,357 @@
+{
+ "feeds": [
+  {
+   "id": "anomaly",
+   "label": "Anomaly activity",
+   "severity": "HIGH",
+   "code": 3,
+   "description": "Abuse, assault, burglary, robbery, stealing, shoplifting - learned from UCF-Crime by the BiGRU.",
+   "alertAt": 64,
+   "source": "test_video.mp4 (CCTV compilation)",
+   "image": "/feeds/anomaly.jpg"
+  },
+  {
+   "id": "fight",
+   "label": "Fight",
+   "severity": "HIGH",
+   "code": 3,
+   "description": "People fighting, punching or beating someone.",
+   "alertAt": 13,
+   "source": "https://www.youtube.com/watch?v=pghj5IUpbgM",
+   "image": "/feeds/fight.jpg"
+  },
+  {
+   "id": "weapon",
+   "label": "Weapon",
+   "severity": "CRITICAL",
+   "code": 3,
+   "description": "Gun or knife pointed at people - armed robbery or attack.",
+   "alertAt": 5,
+   "source": "https://www.youtube.com/watch?v=Oc9ylarxGMw",
+   "image": "/feeds/weapon.jpg"
+  },
+  {
+   "id": "vandalism",
+   "label": "Vandalism",
+   "severity": "MEDIUM",
+   "code": 3,
+   "description": "Smashing cars, windows or property.",
+   "alertAt": 6,
+   "source": "https://www.youtube.com/watch?v=zV0wMxb7ht8",
+   "image": "/feeds/vandalism.jpg"
+  },
+  {
+   "id": "fire",
+   "label": "Fire",
+   "severity": "CRITICAL",
+   "code": 1,
+   "description": "Flames or thick smoke - colour/flicker detector confirmed by the scene recogniser.",
+   "alertAt": 5,
+   "source": "https://www.youtube.com/watch?v=Vhc1KUuCRmM",
+   "image": "/feeds/fire.jpg"
+  },
+  {
+   "id": "explosion",
+   "label": "Explosion",
+   "severity": "CRITICAL",
+   "code": 1,
+   "description": "Blast, gas cylinder or vehicle explosion.",
+   "alertAt": 32,
+   "source": "https://www.youtube.com/watch?v=F3nNn_GoD8k",
+   "image": "/feeds/explosion.jpg"
+  },
+  {
+   "id": "accident",
+   "label": "Road accident",
+   "severity": "CRITICAL",
+   "code": 2,
+   "description": "Vehicle crash, bike hit, person down on the road.",
+   "alertAt": 5,
+   "source": "https://www.youtube.com/watch?v=1fXmdxUzS54",
+   "image": "/feeds/accident.jpg"
+  },
+  {
+   "id": "medical",
+   "label": "Medical emergency",
+   "severity": "CRITICAL",
+   "code": 2,
+   "description": "Person collapsing, fainting or lying unconscious.",
+   "alertAt": 12,
+   "source": "https://www.youtube.com/watch?v=5XxaSa14beI",
+   "image": "/feeds/medical.jpg"
+  },
+  {
+   "id": "stampede",
+   "label": "Stampede",
+   "severity": "CRITICAL",
+   "code": 3,
+   "description": "Crowd crush or a crowd surging through an entrance.",
+   "alertAt": 2,
+   "source": "https://www.youtube.com/watch?v=cvcdR_ykW5I",
+   "image": "/feeds/stampede.jpg"
+  },
+  {
+   "id": "flood",
+   "label": "Flood",
+   "severity": "HIGH",
+   "code": 3,
+   "description": "Water rushing into the area.",
+   "alertAt": 2,
+   "source": "https://www.youtube.com/watch?v=lMU-gofubNM",
+   "image": "/feeds/flood.jpg"
+  },
+  {
+   "id": "collapse",
+   "label": "Collapse",
+   "severity": "CRITICAL",
+   "code": 1,
+   "description": "Building or structure collapsing.",
+   "alertAt": 3,
+   "source": "https://www.youtube.com/watch?v=_vEgatEhun4",
+   "image": "/feeds/collapse.jpg"
+  },
+  {
+   "id": "normal",
+   "label": "Normal",
+   "severity": "CLEAR",
+   "code": 0,
+   "description": "Ordinary activity - no alert. 1 of 12 normal test videos raised a false alarm.",
+   "alertAt": 20,
+   "source": "https://www.youtube.com/watch?v=KMJS66jBtVQ",
+   "image": "/feeds/normal.jpg"
+  }
+ ],
+ "benchmark": [
+  {
+   "system": "Old: BiGRU + fire detector",
+   "videos": "tune",
+   "incidents detected": "14/20",
+   "correct type": "9/20",
+   "normal videos with false alarm": "3/6",
+   "detection %": 70.0,
+   "correct type %": 45.0,
+   "false alarm %": 50.0
+  },
+  {
+   "system": "Old: BiGRU + fire detector",
+   "videos": "heldout",
+   "incidents detected": "9/13",
+   "correct type": "8/13",
+   "normal videos with false alarm": "1/6",
+   "detection %": 69.2,
+   "correct type %": 61.5,
+   "false alarm %": 16.7
+  },
+  {
+   "system": "Old: BiGRU + fire detector",
+   "videos": "all",
+   "incidents detected": "23/33",
+   "correct type": "17/33",
+   "normal videos with false alarm": "4/12",
+   "detection %": 69.7,
+   "correct type %": 51.5,
+   "false alarm %": 33.3
+  },
+  {
+   "system": "New: BiGRU + CLIP + fire detector",
+   "videos": "tune",
+   "incidents detected": "20/20",
+   "correct type": "18/20",
+   "normal videos with false alarm": "1/6",
+   "detection %": 100.0,
+   "correct type %": 90.0,
+   "false alarm %": 16.7
+  },
+  {
+   "system": "New: BiGRU + CLIP + fire detector",
+   "videos": "heldout",
+   "incidents detected": "10/13",
+   "correct type": "10/13",
+   "normal videos with false alarm": "0/6",
+   "detection %": 76.9,
+   "correct type %": 76.9,
+   "false alarm %": 0.0
+  },
+  {
+   "system": "New: BiGRU + CLIP + fire detector",
+   "videos": "all",
+   "incidents detected": "30/33",
+   "correct type": "28/33",
+   "normal videos with false alarm": "1/12",
+   "detection %": 90.9,
+   "correct type %": 84.8,
+   "false alarm %": 8.3
+  }
+ ],
+ "byCategory": [
+  {
+   "category": "BuildingCollapse",
+   "videos": 1,
+   "detected": 1,
+   "correct_type": 1
+  },
+  {
+   "category": "Explosion",
+   "videos": 3,
+   "detected": 3,
+   "correct_type": 3
+  },
+  {
+   "category": "Fight",
+   "videos": 4,
+   "detected": 3,
+   "correct_type": 3
+  },
+  {
+   "category": "Fire",
+   "videos": 4,
+   "detected": 4,
+   "correct_type": 4
+  },
+  {
+   "category": "Flood",
+   "videos": 1,
+   "detected": 1,
+   "correct_type": 1
+  },
+  {
+   "category": "MedicalEmergency",
+   "videos": 5,
+   "detected": 3,
+   "correct_type": 2
+  },
+  {
+   "category": "RoadAccident",
+   "videos": 5,
+   "detected": 5,
+   "correct_type": 5
+  },
+  {
+   "category": "Robbery/Weapon",
+   "videos": 5,
+   "detected": 5,
+   "correct_type": 4
+  },
+  {
+   "category": "Stampede",
+   "videos": 2,
+   "detected": 2,
+   "correct_type": 2
+  },
+  {
+   "category": "Vandalism",
+   "videos": 3,
+   "detected": 3,
+   "correct_type": 3
+  }
+ ],
+ "activities": [
+  {
+   "Activity": "Arrest",
+   "Videos": 12,
+   "Alerted": 12,
+   "Detection %": 100.0,
+   "Time flagged %": 91.0
+  },
+  {
+   "Activity": "Arson",
+   "Videos": 9,
+   "Alerted": 9,
+   "Detection %": 100.0,
+   "Time flagged %": 92.0
+  },
+  {
+   "Activity": "Shooting",
+   "Videos": 4,
+   "Alerted": 4,
+   "Detection %": 100.0,
+   "Time flagged %": 100.0
+  },
+  {
+   "Activity": "Vandalism",
+   "Videos": 7,
+   "Alerted": 7,
+   "Detection %": 100.0,
+   "Time flagged %": 96.0
+  },
+  {
+   "Activity": "Burglary",
+   "Videos": 18,
+   "Alerted": 17,
+   "Detection %": 94.0,
+   "Time flagged %": 77.0
+  },
+  {
+   "Activity": "Fighting",
+   "Videos": 11,
+   "Alerted": 10,
+   "Detection %": 91.0,
+   "Time flagged %": 81.0
+  },
+  {
+   "Activity": "RoadAccidents",
+   "Videos": 24,
+   "Alerted": 21,
+   "Detection %": 88.0,
+   "Time flagged %": 73.0
+  },
+  {
+   "Activity": "Abuse",
+   "Videos": 7,
+   "Alerted": 6,
+   "Detection %": 86.0,
+   "Time flagged %": 82.0
+  },
+  {
+   "Activity": "Stealing",
+   "Videos": 22,
+   "Alerted": 19,
+   "Detection %": 86.0,
+   "Time flagged %": 68.0
+  },
+  {
+   "Activity": "Explosion",
+   "Videos": 6,
+   "Alerted": 5,
+   "Detection %": 83.0,
+   "Time flagged %": 74.0
+  },
+  {
+   "Activity": "Robbery",
+   "Videos": 25,
+   "Alerted": 20,
+   "Detection %": 80.0,
+   "Time flagged %": 71.0
+  },
+  {
+   "Activity": "Assault",
+   "Videos": 8,
+   "Alerted": 6,
+   "Detection %": 75.0,
+   "Time flagged %": 64.0
+  },
+  {
+   "Activity": "Shoplifting",
+   "Videos": 4,
+   "Alerted": 2,
+   "Detection %": 50.0,
+   "Time flagged %": 29.0
+  },
+  {
+   "Activity": "Normal (false alarm)",
+   "Videos": 161,
+   "Alerted": 64,
+   "Detection %": 40.0,
+   "Time flagged %": 22.0
+  }
+ ],
+ "bigru": {
+  "accuracy": 80.96,
+  "recall": 76.42,
+  "precision": 58.44,
+  "falseAlarm": 17.57,
+  "clipAuc": 0.8238,
+  "videoAuc": 0.8144,
+  "macroF1": 0.477
+ }
+}

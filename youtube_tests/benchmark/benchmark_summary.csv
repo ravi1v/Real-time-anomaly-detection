@@ -1,0 +1,7 @@
+system,videos,incidents detected,correct type,normal videos with false alarm,detection %,correct type %,false alarm %
+Old: BiGRU + fire detector,tune,14/20,9/20,3/6,70.0,45.0,50.0
+Old: BiGRU + fire detector,heldout,9/13,8/13,1/6,69.2,61.5,16.7
+Old: BiGRU + fire detector,all,23/33,17/33,4/12,69.7,51.5,33.3
+New: BiGRU + CLIP + fire detector,tune,20/20,18/20,1/6,100.0,90.0,16.7
+New: BiGRU + CLIP + fire detector,heldout,10/13,10/13,0/6,76.9,76.9,0.0
+New: BiGRU + CLIP + fire detector,all,30/33,28/33,1/12,90.9,84.8,8.3

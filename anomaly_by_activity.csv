@@ -1,0 +1,15 @@
+Activity,Videos,Alerted,Detection %,Time flagged %
+Arrest,12,12,100.0,91.0
+Arson,9,9,100.0,92.0
+Shooting,4,4,100.0,100.0
+Vandalism,7,7,100.0,96.0
+Burglary,18,17,94.0,77.0
+Fighting,11,10,91.0,81.0
+RoadAccidents,24,21,88.0,73.0
+Abuse,7,6,86.0,82.0
+Stealing,22,19,86.0,68.0
+Explosion,6,5,83.0,74.0
+Robbery,25,20,80.0,71.0
+Assault,8,6,75.0,64.0
+Shoplifting,4,2,50.0,29.0
+Normal (false alarm),161,64,40.0,22.0

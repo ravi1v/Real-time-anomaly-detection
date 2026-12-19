@@ -1,0 +1,46 @@
+CLASSIFICATION REPORTS - Real-Time Public Safety Surveillance System
+=====================================================================
+
+1) BiGRU 4-class (final, bigru_4class.pth) - UCF-Crime, 318 held-out videos
+   Unit: 10-second clips (15,733 windows). Videos never seen in training.
+
+               precision    recall  f1-score   support
+       Normal      0.915     0.824     0.867     11890
+         Fire      0.235     0.315     0.270       219
+RoadAccidents      0.092     0.236     0.133       258
+      Anomaly      0.583     0.705     0.638      3366
+
+     accuracy                          0.782     15733
+    macro avg      0.457     0.520     0.477     15733
+ weighted avg      0.821     0.782     0.798     15733
+
+   Normal vs Abnormal: accuracy 80.96 %, recall 76.42 %, precision 58.44 %,
+   false-alarm rate 17.57 %, clip ROC-AUC 0.824, video ROC-AUC 0.814
+
+   (v1 for comparison: accuracy 0.787, macro-F1 0.447, Fire recall 0.128)
+
+
+2) Complete system (BiGRU + CLIP scene recogniser + fire detector)
+   Real-world benchmark: 45 YouTube CCTV videos (33 incidents, 12 normal)
+   Unit: whole video. Prediction = FIRST alert raised (none = Normal).
+   Strict: the generic "Anomaly" label counts as wrong when a specific type exists.
+
+                  precision    recall  f1-score   support
+          Normal      0.786     0.917     0.846        12
+  Fire/Explosion      0.750     0.857     0.800         7
+    RoadAccident      0.833     1.000     0.909         5
+           Fight      1.000     0.250     0.400         4
+  Robbery/Weapon      1.000     0.400     0.571         5
+MedicalEmergency      0.667     0.400     0.500         5
+        Stampede      0.667     1.000     0.800         2
+           Flood      1.000     1.000     1.000         1
+       Vandalism      1.000     0.667     0.800         3
+BuildingCollapse      1.000     1.000     1.000         1
+
+        accuracy                          0.733        45
+       macro avg      0.791     0.681     0.693        45
+    weighted avg      0.834     0.733     0.739        45
+
+   Normal vs Emergency (video level): accuracy 91.1 %, recall 90.9 %,
+   precision 96.8 %, false-alarm rate 8.3 %  (TP 30, FP 1, FN 3, TN 11)
+   Correct type among ANY alert in the video: 28 / 33 incidents (84.8 %)

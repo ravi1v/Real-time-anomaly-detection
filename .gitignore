@@ -1,0 +1,19 @@
+# secrets - holds the Gmail App Password
+settings.json
+
+# large data / generated files
+features/
+manifest_train.csv
+manifest_test.csv
+*.mp4
+uploads/
+alert_snapshots/
+*_timeline.csv
+*_timeline.png
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+youtube_tests/benchmark/cache/
+website/node_modules/
+website/.next/

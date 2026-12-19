@@ -1,0 +1,11 @@
+category,videos,detected,correct_type
+BuildingCollapse,1,1,1
+Explosion,3,3,3
+Fight,4,3,3
+Fire,4,4,4
+Flood,1,1,1
+MedicalEmergency,5,3,2
+RoadAccident,5,5,5
+Robbery/Weapon,5,5,4
+Stampede,2,2,2
+Vandalism,3,3,3
